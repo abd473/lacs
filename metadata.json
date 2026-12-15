@@ -1,0 +1,6 @@
+{
+  "name": "مؤسسة LACS — فلسطين",
+  "description": "مؤسسة LACS في فلسطين — خدمات وبرامج تمكين الشباب وبناء المبادرات المجتمعية المستدامة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
